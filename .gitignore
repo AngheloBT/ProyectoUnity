@@ -1,0 +1,53 @@
+# Unity generated folders
+Library/
+Temp/
+Obj/
+Build/
+Builds/
+Logs/
+UserSettings/
+MemoryCaptures/
+
+# Asset Store and Plastic SCM
+Assets/AssetStoreTools/
+Assets/Plugins/PlasticSCM*
+
+# IDE and build system files
+.vs/
+.vscode/
+.idea/
+.gradle/
+ExportedObj/
+.consulo/
+
+# Project files
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Build artifacts
+*.apk
+*.aab
+*.app
+*.unitypackage
+
+# Addressables and StreamingAssets
+Assets/AddressableAssetsData/*/*.bin*
+Assets/StreamingAssets/aa.meta
+Assets/StreamingAssets/*/aa/*
+
+# System files
+.DS_Store
+Thumbs.db
+Desktop.ini
